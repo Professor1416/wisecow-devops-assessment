@@ -1,0 +1,13 @@
+# Runtime logs
+*.log
+
+# Keep the sample access log used for testing
+!problem-2-scripting/log-file-analyzer/sample-access.log
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/

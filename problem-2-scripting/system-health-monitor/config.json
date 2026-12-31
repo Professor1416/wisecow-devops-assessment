@@ -1,0 +1,12 @@
+
+{
+    "thresholds": {
+        "cpu_percent": 80,
+        "memory_percent": 80,
+        "disk_percent": 80,
+        "process_count": 300
+    },
+    "disk_path": "/",
+    "cpu_sample_interval": 1,
+    "log_file": "health_monitor.log"
+}
