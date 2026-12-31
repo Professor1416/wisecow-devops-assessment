@@ -1,0 +1,7 @@
+.git
+.gitignore
+README.md
+SOURCE.md
+k8s/
+*.log
+.env
