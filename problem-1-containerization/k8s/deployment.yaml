@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: wisecow
-          image: YOUR_DOCKERHUB_USERNAME/wisecow:1.1
+          image: dasnur11/wisecow:1.1
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
