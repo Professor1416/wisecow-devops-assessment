@@ -1,6 +1,6 @@
-\# Problem 2 – Python Scripting
+# Problem 2 – Python Scripting
 
-\## Overview
+## Overview
 
 This section contains two Python-based automation tasks implemented using the Python standard library.
 
@@ -10,7 +10,7 @@ The objectives were selected to demonstrate practical Linux system administratio
 
 
 
-\## Objective 1: System Health Monitor
+## Objective 1: System Health Monitor
 
 \*\*Location:\*\* `system-health-monitor/`
 
@@ -118,7 +118,7 @@ python3 log-file-analyzer/log\_analyzer.py \\
 
 
 
-\## Technologies Used
+## Technologies Used
 
 \- Python 3
 
@@ -138,26 +138,16 @@ python3 log-file-analyzer/log\_analyzer.py \\
 
 
 
-\## Testing
+## Testing
 
 Both scripts were executed and tested in WSL Ubuntu using Python 3.14.4.
-
-
-
 The System Health Monitor successfully collected system metrics and generated a log file.
-
-
-
 The Web Server Log Analyzer successfully processed the supplied sample access log and generated the expected request statistics.
 
-
-
-\## Limitations
+## Limitations
 
 \- The System Health Monitor performs a single monitoring snapshot per execution; it is not a continuous monitoring daemon.
-
 \- The Log Analyzer supports a common Apache/Nginx access-log structure. Other log formats may require parser changes.
-
 \- The supplied access log is test data, not production server traffic.
 
 
