@@ -14,6 +14,12 @@ spec:
       labels:
         app: wisecow
     spec:
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
       containers:
         - name: wisecow
           image: dasnur11/wisecow:1.1
@@ -22,6 +28,11 @@ spec:
             - name: http
               containerPort: 4499
               protocol: TCP
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop:
+                - ALL
           readinessProbe:
             tcpSocket:
               port: http
